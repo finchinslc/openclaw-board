@@ -1,8 +1,14 @@
 # OpenClaw Board
 
+[![GitHub release](https://img.shields.io/github/release/finchinslc/openclaw-board.svg)](https://github.com/finchinslc/openclaw-board/releases)
 [![npm downloads](https://img.shields.io/npm/dm/openclaw-board-installer.svg)](https://www.npmjs.com/package/openclaw-board-installer)
 
 A kanban-style task board for human-AI collaboration, built for [OpenClaw](https://github.com/openclaw/openclaw).
+
+## 🆕 What's New
+
+- **Initial Release (v0.1.0)** — Full-featured Kanban board with real-time sync, drag-and-drop, task dependencies, and WebSocket updates
+- See [CHANGELOG.md](./CHANGELOG.md) for complete version history
 
 ## Features
 

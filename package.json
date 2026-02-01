@@ -1,7 +1,19 @@
 {
   "name": "openclaw-board",
   "version": "0.1.0",
+  "description": "Kanban-style task board for human-AI collaboration, built for OpenClaw",
   "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/finchinslc/openclaw-board.git"
+  },
+  "homepage": "https://github.com/finchinslc/openclaw-board#readme",
+  "bugs": {
+    "url": "https://github.com/finchinslc/openclaw-board/issues"
+  },
+  "keywords": ["openclaw", "kanban", "task-management", "ai-collaboration", "project-management"],
+  "author": "Finch",
+  "license": "MIT",
   "overrides": {
     "hono": "^4.11.7",
     "lodash": "^4.17.22"
